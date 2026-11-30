@@ -1304,7 +1304,6 @@ DEPENDENCIES
   metanorma-utils!
   moxml!
   pubid (~> 2.0)
-  relaton-render (= 3.0.0)
   sassc-embedded
   suma!
 
